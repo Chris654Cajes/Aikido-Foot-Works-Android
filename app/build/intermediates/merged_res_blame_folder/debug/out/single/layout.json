@@ -16,8 +16,8 @@
         "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\layout\\activity_main.xml"
     },
     {
-        "merged": "com.aikido.footwork.app-mergeDebugResources-44:/layout/activity_detection_land.xml",
-        "source": "com.aikido.footwork.app-main-47:/layout/activity_detection_land.xml"
+        "merged": "com.aikido.footwork.app-mergeDebugResources-44:/layout/activity_records.xml",
+        "source": "com.aikido.footwork.app-main-47:/layout/activity_records.xml"
     },
     {
         "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-mergeDebugResources-44:\\layout\\item_footwork_card.xml",

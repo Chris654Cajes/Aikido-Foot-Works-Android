@@ -47,10 +47,16 @@ public class DetectionActivity extends AppCompatActivity {
 
     public static final String EXTRA_FOOTWORK = "extra_footwork";
 
-    private static final int SESSION_DURATION_MS = 30_000;
+    // Session is 60 seconds total — slower pace gives user time to adjust
+    private static final int SESSION_DURATION_MS = 60_000;
+
+    // Pose analysis throttle — only analyze every 2 seconds so the user
+    // has time to see feedback and correct their footwork before the next read
+    private static final long ANALYSIS_INTERVAL_MS = 2_000;
+
     private static final int CAMERA_PERMISSION_CODE = 100;
 
-    // UI — re-bound after every layout inflation
+    // UI
     private PreviewView cameraPreview;
     private SkeletonOverlayView skeletonOverlay;
     private TextView tvFootworkName, tvDetectionStatus, tvStatusLabel, tvStatusSubtitle;
@@ -66,7 +72,10 @@ public class DetectionActivity extends AppCompatActivity {
     private FootworkAnalyzer analyzer;
     private String targetFootwork;
 
-    // Session state — survives rotation (we handle configChanges)
+    // Throttle — tracks when the last analysis was run
+    private long lastAnalysisTime = 0;
+
+    // Session state
     private boolean isSessionRunning = false;
     private CountDownTimer sessionTimer;
     private int remainingSeconds = SESSION_DURATION_MS / 1000;
@@ -208,6 +217,17 @@ public class DetectionActivity extends AppCompatActivity {
             return;
         }
 
+        long now = System.currentTimeMillis();
+
+        // Throttle: only run pose analysis every ANALYSIS_INTERVAL_MS (2 seconds).
+        // The camera preview still streams live — only the scoring/HUD update is slowed.
+        // This gives the user time to see the feedback and adjust before the next read.
+        if (now - lastAnalysisTime < ANALYSIS_INTERVAL_MS) {
+            imageProxy.close();
+            return;
+        }
+        lastAnalysisTime = now;
+
         InputImage image = InputImage.fromMediaImage(
                 imageProxy.getImage(),
                 imageProxy.getImageInfo().getRotationDegrees()
@@ -296,6 +316,8 @@ public class DetectionActivity extends AppCompatActivity {
         tvStatusSubtitle.setText(subtitle);
         statusColorBar.setBackgroundTintList(
                 android.content.res.ColorStateList.valueOf(color));
+
+        saveSession();
     }
 
     // ---- Session ------------------------------------------------------------
@@ -311,6 +333,7 @@ public class DetectionActivity extends AppCompatActivity {
         frameCount = 0;
         remainingSeconds = SESSION_DURATION_MS / 1000;
         lastStatus = FootworkAnalyzer.STATUS_MODERATE;
+        lastAnalysisTime = 0; // reset throttle so first read is immediate
         restoreSessionUI();
 
         sessionTimer = new CountDownTimer(SESSION_DURATION_MS, 1000) {
@@ -318,9 +341,9 @@ public class DetectionActivity extends AppCompatActivity {
             public void onTick(long millisUntilFinished) {
                 remainingSeconds = (int)(millisUntilFinished / 1000);
                 tvCountdown.setText(String.valueOf(remainingSeconds));
-                if (remainingSeconds <= 5)
+                if (remainingSeconds <= 10)
                     tvCountdown.setTextColor(getColor(R.color.status_tense));
-                else if (remainingSeconds <= 10)
+                else if (remainingSeconds <= 20)
                     tvCountdown.setTextColor(getColor(R.color.status_moderate));
                 else
                     tvCountdown.setTextColor(getColor(R.color.white_pure));
@@ -334,13 +357,17 @@ public class DetectionActivity extends AppCompatActivity {
         isSessionRunning = false;
         if (sessionTimer != null) sessionTimer.cancel();
         remainingSeconds = SESSION_DURATION_MS / 1000;
+
         btnStartStop.setText("START SESSION");
         btnStartStop.setBackgroundTintList(
                 android.content.res.ColorStateList.valueOf(getColor(R.color.indigo_600)));
+        btnStartStop.setVisibility(View.VISIBLE); // always keep button visible
         layoutRecording.setVisibility(View.INVISIBLE);
         dotRecording.clearAnimation();
-        tvCountdown.setText("30");
+        tvCountdown.setText("60");
         tvCountdown.setTextColor(getColor(R.color.white_pure));
+
+        // Only save if we actually captured frames
         if (frameCount > 0) saveSession();
     }
 

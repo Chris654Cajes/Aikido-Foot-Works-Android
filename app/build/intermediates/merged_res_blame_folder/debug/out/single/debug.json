@@ -4,12 +4,12 @@
         "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_status_badge.xml"
     },
     {
-        "merged": "com.aikido.footwork.app-merged_res-45:/layout_activity_detection_land.xml.flat",
-        "source": "com.aikido.footwork.app-main-47:/layout/activity_detection_land.xml"
-    },
-    {
         "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_hero_gradient.xml.flat",
         "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_hero_gradient.xml"
+    },
+    {
+        "merged": "com.aikido.footwork.app-merged_res-45:/layout_activity_records.xml.flat",
+        "source": "com.aikido.footwork.app-main-47:/layout/activity_records.xml"
     },
     {
         "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_placeholder.xml.flat",
