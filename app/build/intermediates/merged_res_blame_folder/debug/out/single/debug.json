@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_status_badge.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_status_badge.xml"
+    },
+    {
+        "merged": "com.aikido.footwork.app-merged_res-45:/layout_activity_detection_land.xml.flat",
+        "source": "com.aikido.footwork.app-main-47:/layout/activity_detection_land.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_hero_gradient.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_hero_gradient.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_placeholder.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\placeholder.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_gradient_bottom.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_gradient_bottom.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_icon_button.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_icon_button.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\layout_activity_detection.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\layout\\activity_detection.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_ic_back.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_status_bar.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_status_bar.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_dot_red.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_dot_red.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_recording_pill.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_recording_pill.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\layout_item_footwork_card.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\layout\\item_footwork_card.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\layout_item_record.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\layout\\item_record.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_gradient_top.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_gradient_top.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\layout_activity_main.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\layout_activity_records.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\layout\\activity_records.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_ic_camera.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_gradient_right.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_gradient_right.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_ic_delete.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_ic_rotate.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\ic_rotate.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_metric_card.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_metric_card.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_icon_button_danger.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_icon_button_danger.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_ic_records.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\ic_records.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_app_icon.png.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\app_icon.png"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\layout_activity_detection_land.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\layout\\activity_detection_land.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-merged_res-45:\\drawable_bg_badge.xml.flat",
+        "source": "D:\\.gradle\\daemon\\8.6\\com.aikido.footwork.app-main-47:\\drawable\\bg_badge.xml"
+    }
+]

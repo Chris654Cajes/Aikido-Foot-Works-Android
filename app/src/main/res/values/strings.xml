@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aikido Footwork</string>
+    <string name="app_subtitle">Ashi Sabaki Analyzer</string>
+    <string name="start_session">Begin Training</string>
+    <string name="view_records">View Records</string>
+    <string name="recording">Recording Session</string>
+    <string name="score">Score</string>
+    <string name="feet_legs">Feet &amp; Legs</string>
+    <string name="relaxation">Relaxation</string>
+    <string name="tension">Tension</string>
+    <string name="status">Status</string>
+    <string name="session_records">Session Records</string>
+    <string name="no_records">No sessions recorded yet.\nBegin training to see your history.</string>
+    <string name="reset_filter">Reset Filters</string>
+    <string name="filter_sort">Filter &amp; Sort</string>
+    <string name="records_count">%d Records</string>
+
+    <!-- Footwork names -->
+    <string-array name="footwork_names">
+        <item>Tsugi-ashi</item>
+        <item>Ayumi-ashi</item>
+        <item>Okuri-ashi</item>
+        <item>Tenkan</item>
+        <item>Irimi-Tenkan</item>
+        <item>Tenshin</item>
+        <item>Tenkai</item>
+        <item>Kosa-ashi</item>
+    </string-array>
+
+    <string-array name="footwork_descriptions">
+        <item>Shuffling Step — back foot meets front before forward movement</item>
+        <item>Walking Step — natural alternating rear-to-front motion</item>
+        <item>Sliding Foot — maintain distance, one foot follows the other</item>
+        <item>Turning — 180° pivot, back foot sweeps in circular motion</item>
+        <item>Entering &amp; Turning — irimi entry combined with tenkan pivot</item>
+        <item>Retreating — diagonal retreat off the attack line</item>
+        <item>Pivoting — stationary 180° pivot on balls of feet</item>
+        <item>Cross Step — one foot crosses over the other</item>
+    </string-array>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Indigo Blue Palette -->
+    <color name="indigo_900">#1A1464</color>
+    <color name="indigo_800">#251882</color>
+    <color name="indigo_700">#3020A0</color>
+    <color name="indigo_600">#3D27C0</color>
+    <color name="indigo_500">#4F3CD6</color>
+    <color name="indigo_400">#6B5CE7</color>
+    <color name="indigo_300">#9080EE</color>
+    <color name="indigo_200">#BAB2F5</color>
+    <color name="indigo_100">#E0DCFB</color>
+    <color name="indigo_50">#F2F0FD</color>
+
+    <!-- Neutrals -->
+    <color name="black_pure">#000000</color>
+    <color name="black_rich">#0A0A0F</color>
+    <color name="black_surface">#111118</color>
+    <color name="black_card">#1A1A24</color>
+    <color name="white_pure">#FFFFFF</color>
+    <color name="white_off">#F8F8FC</color>
+    <color name="white_muted">#E8E8F0</color>
+    <color name="gray_400">#9090A8</color>
+    <color name="gray_600">#60607A</color>
+
+    <!-- Status Colors -->
+    <color name="status_relaxed">#22C55E</color>
+    <color name="status_moderate">#F59E0B</color>
+    <color name="status_tense">#EF4444</color>
+    <color name="status_relaxed_bg">#0F3A1F</color>
+    <color name="status_moderate_bg">#3A2800</color>
+    <color name="status_tense_bg">#3A0F0F</color>
+
+    <!-- Score Colors -->
+    <color name="score_excellent">#6B5CE7</color>
+    <color name="score_good">#22C55E</color>
+    <color name="score_fair">#F59E0B</color>
+    <color name="score_poor">#EF4444</color>
+
+    <!-- Skeleton Colors -->
+    <color name="skeleton_correct">#22C55E</color>
+    <color name="skeleton_incorrect">#EF4444</color>
+    <color name="skeleton_neutral">#6B5CE7</color>
+    <color name="skeleton_joints">#FFFFFF</color>
+</resources>

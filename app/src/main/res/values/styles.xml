@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AikidoFootwork" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/indigo_600</item>
+        <item name="colorPrimaryVariant">@color/indigo_800</item>
+        <item name="colorOnPrimary">@color/white_pure</item>
+        <item name="colorSecondary">@color/indigo_400</item>
+        <item name="colorOnSecondary">@color/white_pure</item>
+        <item name="android:colorBackground">@color/black_rich</item>
+        <item name="colorSurface">@color/black_card</item>
+        <item name="colorOnSurface">@color/white_pure</item>
+        <item name="android:statusBarColor">@color/black_pure</item>
+        <item name="android:navigationBarColor">@color/black_pure</item>
+        <item name="android:windowBackground">@color/black_rich</item>
+        <item name="android:textColorPrimary">@color/white_pure</item>
+        <item name="android:textColorSecondary">@color/gray_400</item>
+    </style>
+
+    <style name="TextStyle.Display" parent="">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextStyle.Label" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/gray_400</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Card.Session" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/black_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="strokeColor">@color/indigo_900</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/indigo_600</item>
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <style name="Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/indigo_400</item>
+        <item name="android:textColor">@color/indigo_400</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="Chip.Filter" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipBackgroundColor">@color/black_card</item>
+        <item name="chipStrokeColor">@color/indigo_800</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/white_muted</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+</resources>

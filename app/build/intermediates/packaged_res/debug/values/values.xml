@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="footwork_descriptions">
+        <item>Shuffling Step — back foot meets front before forward movement</item>
+        <item>Walking Step — natural alternating rear-to-front motion</item>
+        <item>Sliding Foot — maintain distance, one foot follows the other</item>
+        <item>Turning — 180° pivot, back foot sweeps in circular motion</item>
+        <item>Entering &amp; Turning — irimi entry combined with tenkan pivot</item>
+        <item>Retreating — diagonal retreat off the attack line</item>
+        <item>Pivoting — stationary 180° pivot on balls of feet</item>
+        <item>Cross Step — one foot crosses over the other</item>
+    </string-array>
+    <string-array name="footwork_names">
+        <item>Tsugi-ashi</item>
+        <item>Ayumi-ashi</item>
+        <item>Okuri-ashi</item>
+        <item>Tenkan</item>
+        <item>Irimi-Tenkan</item>
+        <item>Tenshin</item>
+        <item>Tenkai</item>
+        <item>Kosa-ashi</item>
+    </string-array>
+    <color name="black_card">#1A1A24</color>
+    <color name="black_pure">#000000</color>
+    <color name="black_rich">#0A0A0F</color>
+    <color name="black_surface">#111118</color>
+    <color name="gray_400">#9090A8</color>
+    <color name="gray_600">#60607A</color>
+    <color name="indigo_100">#E0DCFB</color>
+    <color name="indigo_200">#BAB2F5</color>
+    <color name="indigo_300">#9080EE</color>
+    <color name="indigo_400">#6B5CE7</color>
+    <color name="indigo_50">#F2F0FD</color>
+    <color name="indigo_500">#4F3CD6</color>
+    <color name="indigo_600">#3D27C0</color>
+    <color name="indigo_700">#3020A0</color>
+    <color name="indigo_800">#251882</color>
+    <color name="indigo_900">#1A1464</color>
+    <color name="score_excellent">#6B5CE7</color>
+    <color name="score_fair">#F59E0B</color>
+    <color name="score_good">#22C55E</color>
+    <color name="score_poor">#EF4444</color>
+    <color name="skeleton_correct">#22C55E</color>
+    <color name="skeleton_incorrect">#EF4444</color>
+    <color name="skeleton_joints">#FFFFFF</color>
+    <color name="skeleton_neutral">#6B5CE7</color>
+    <color name="status_moderate">#F59E0B</color>
+    <color name="status_moderate_bg">#3A2800</color>
+    <color name="status_relaxed">#22C55E</color>
+    <color name="status_relaxed_bg">#0F3A1F</color>
+    <color name="status_tense">#EF4444</color>
+    <color name="status_tense_bg">#3A0F0F</color>
+    <color name="white_muted">#E8E8F0</color>
+    <color name="white_off">#F8F8FC</color>
+    <color name="white_pure">#FFFFFF</color>
+    <string name="app_name">Aikido Footwork</string>
+    <string name="app_subtitle">Ashi Sabaki Analyzer</string>
+    <string name="feet_legs">Feet &amp; Legs</string>
+    <string name="filter_sort">Filter &amp; Sort</string>
+    <string name="no_records">No sessions recorded yet.\nBegin training to see your history.</string>
+    <string name="recording">Recording Session</string>
+    <string name="records_count">%d Records</string>
+    <string name="relaxation">Relaxation</string>
+    <string name="reset_filter">Reset Filters</string>
+    <string name="score">Score</string>
+    <string name="session_records">Session Records</string>
+    <string name="start_session">Begin Training</string>
+    <string name="status">Status</string>
+    <string name="tension">Tension</string>
+    <string name="view_records">View Records</string>
+    <style name="Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/indigo_600</item>
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <style name="Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/indigo_400</item>
+        <item name="android:textColor">@color/indigo_400</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="Card.Session" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/black_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="strokeColor">@color/indigo_900</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="Chip.Filter" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipBackgroundColor">@color/black_card</item>
+        <item name="chipStrokeColor">@color/indigo_800</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/white_muted</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+    <style name="TextStyle.Display" parent="">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="TextStyle.Label" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/gray_400</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="Theme.AikidoFootwork" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/indigo_600</item>
+        <item name="colorPrimaryVariant">@color/indigo_800</item>
+        <item name="colorOnPrimary">@color/white_pure</item>
+        <item name="colorSecondary">@color/indigo_400</item>
+        <item name="colorOnSecondary">@color/white_pure</item>
+        <item name="android:colorBackground">@color/black_rich</item>
+        <item name="colorSurface">@color/black_card</item>
+        <item name="colorOnSurface">@color/white_pure</item>
+        <item name="android:statusBarColor">@color/black_pure</item>
+        <item name="android:navigationBarColor">@color/black_pure</item>
+        <item name="android:windowBackground">@color/black_rich</item>
+        <item name="android:textColorPrimary">@color/white_pure</item>
+        <item name="android:textColorSecondary">@color/gray_400</item>
+    </style>
+</resources>
